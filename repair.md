@@ -4,7 +4,7 @@ title: Guitar Repair
 subtitle: Your Guitar, but Better.
 ---
 
-![Description of picture](assets/img/ericfixesguitars.jpg "ham")
+![efixes](/assets/img/ericfixesguitars.jpg){: .mx-auto.d-block :}
 
 Whether it’s time for a setup, your electronics are acting up, or your guitar has taken a little more abuse than it should have, Eric can help get things back in shape. 
 
